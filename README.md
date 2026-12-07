@@ -76,7 +76,7 @@ CGPA: **7.88 / 10**
 I'm open to entry-level software development opportunities, project collaborations, and conversations about Java, software engineering, and AI.
 
 - **Email:** [mohdshoaib0307@gmail.com](mailto:mohdshoaib0307@gmail.com)
-- **LinkedIn:** [linkedin.com/in/shoaib](https://www.linkedin.com/in/shoaib)
+- **LinkedIn:** [linkedin.com/in/shoaib](https://www.linkedin.com/in/mohammed-shoaib-8a6282229/)
 - **GitHub:** [github.com/Mshoaib04](https://github.com/Mshoaib04)
 
 ---
