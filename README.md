@@ -17,7 +17,7 @@ I like taking a project from idea to working features: understanding the problem
 ## 🧰 Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,bash,git,github" alt="Java, Python, MySQL, HTML, CSS, Bash, Git, and GitHub" />
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,bash,git,github,docker,kubernetes" alt="Java, Python, MySQL, HTML, CSS, Bash, Git, GitHub, Docker, and Kubernetes" />
 </p>
 
 | Area | Technologies |
@@ -26,6 +26,7 @@ I like taking a project from idea to working features: understanding the problem
 | **Data** | MySQL · SQL · JDBC |
 | **Web** | HTML · CSS |
 | **Tools** | Git · GitHub · Bash · Google Antigravity |
+| **DevOps** | Docker · Kubernetes |
 
 ---
 
